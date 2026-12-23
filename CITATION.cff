@@ -10,14 +10,14 @@ authors:
 abstract: "We give an independent, matrix-free, factorial-free Hasse-derivative proof that any l >= 1 essentially distinct integer polynomials have algebraic complexity at most l - 1 (the bound posed in Problem 34 of Kuca, arXiv:2603.18974, and previously proved via confluent Vandermonde derivative matrices by A. Gupta, doi:10.5281/zenodo.25208353), and establish three structural refinements. First (Theorem 1.1 and Corollary 1.2), over any field K of characteristic 0 or exceeding the relation degree D, consider N >= 2 polynomial forms c_j b(x) + a_j(x) in K[x_1, ..., x_s] with nonzero slopes c_j in K*, pairwise nonconstant normalized shift differences a_i/c_i - a_j/c_j not in K (i != j), and pivot b(x) transcendental over K(a_1/c_1, ..., a_N/c_N) (or pairwise non-parallel affine-linear forms in at least two variables); any nontrivial relation sum_j=1^N Q_j(c_j b(x) + a_j(x)) = 0 of maximum degree D obeys D <= |j : Q_j != 0| - 2 <= N - 2 and, when D >= 1, a sharp degree-profile law with sum_j=1^N max(0, deg Q_j) >= D(D + 5)/2, attained over Z[t] by power-of-2 cascades. Second (Lemma 3.1, Theorem 3.2, and Corollary 3.3), universal 0, 1-step graded span monotonicity over any commutative K-algebra with char(K) = 0 or char(K) > k yields sharp graded Hilbert-function and relation-space bounds for these separated polynomial forms (N >= 2, or a nonconstant form when N = 1) and for pairwise non-parallel affine-linear forms in at least two variables: for every k >= 0 with char(K) = 0 or char(K) > k, the degree-truncated relation space modulo constants satisfies dim_K(V^_<= k / C) <= sum_t=1^k max(0, N - 1 - t) <= C(N - 1, 2), and when char(K) = 0 the full relation space obeys dim_K(V^ / C) <= C(N - 1, 2) and dim_K(V^*) <= C(N, 2); moreover, for N >= 3 separated polynomial forms under char(K) = 0 or char(K) > N - 2, equality dim_K(V^*_<= N - 2 / C) = C(N - 1, 2) holds if and only if the normalized shifts a_j/c_j form a one-dimensional affine pencil. On Weyl systems, this gives sharp Weyl-polynomial growth dim_R w_k(P) >= min(l, k) and uniform l-step Weyl recurrence stabilization. Finally (Proposition 4.1), explicit Frobenius witnesses and non-pivot counterexamples prove threshold sharpness across every hypothesis. For the polarized tropical theory, complete length <= 5 complexity equality, and prime-characteristic breakdown, see the companion sequel (doi:10.5281/zenodo.25431903, Hexagon 2612.04620)."
 license: "Apache-2.0"
 repository-code: "https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity"
-date-released: "2026-12-20"
+date-released: "2026-12-23"
 doi: "10.5281/zenodo.25361647"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25361647"
     description: "Zenodo Concept DOI (always resolves to the latest version)"
   - type: url
-    value: "https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000302&version=1"
+    value: "https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000302&version=2"
     description: "Palomar Registry of Lean-verified mathematics (PALOMAR-2026-12-19-000302)"
 keywords:
   - "mathematics"
